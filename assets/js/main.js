@@ -95,6 +95,22 @@ const lspUnits = [
 // 3. Data 10 Sertifikat Resmi Universitas Gunadarma
 const certificatesData = [
     {
+        no: "#932729947",
+        cat: "net",
+        issuer: "Yureka Education Center",
+        verified_id: "Terverifikasi QR Code",
+        verified_en: "QR Code Verified",
+        badge_id: "Bahasa Inggris Teknis (Skor: 96/100)",
+        badge_en: "Technical English (Score: 96/100)",
+        title_id: "Basic English Online Course for Programmer",
+        title_en: "Basic English Online Course for Programmer",
+        date_id: "26 Oktober 2026 (30 Jam)",
+        date_en: "October 26, 2026 (30 Hours)",
+        topics_id: "Essential English Tenses, Positive & Negative Statements, Daily Professional Expressions, Technical CV & Cover Letter Writing",
+        topics_en: "Essential English Tenses, Positive & Negative Statements, Daily Professional Expressions, Technical CV & Cover Letter Writing",
+        file: "assets/certificates/11_Basic_English_for_Programmer_Yureka_2026.pdf"
+    },
+    {
         no: "113666",
         cat: "web",
         badge_id: "Pelatihan Pengembangan Web",
@@ -234,6 +250,7 @@ const techSkills = [
     { name: "React.js", category: "frontend", level: "Intermediate", desc_id: "Component-Based UI", desc_en: "Component-Based UI", icon: "⚛️" },
     { name: "Next.js", category: "frontend", level: "Intermediate", desc_id: "Modern React Framework", desc_en: "Modern React Framework", icon: "▲" },
     { name: "Go (Golang)", category: "backend", level: "Intermediate", desc_id: "REST HTTP, SQL & TDD", desc_en: "REST HTTP, SQL & TDD", icon: "🐹" },
+    { name: "REST API & Gemini API", category: "backend", level: "Advanced", desc_id: "Integrasi JSON, Endpoint & AI API", desc_en: "JSON Endpoints & AI API Integration", icon: "🔌" },
     { name: "HTML5 & CSS3", category: "frontend", level: "Advanced", desc_id: "Semantic Web & Responsive UI", desc_en: "Semantic Web & Responsive UI", icon: "🎨" },
     { name: "Tailwind CSS", category: "frontend", level: "Advanced", desc_id: "Utility-First Styling", desc_en: "Utility-First Styling", icon: "🌊" },
     { name: "Bootstrap 5", category: "frontend", level: "Advanced", desc_id: "Responsive UI Grid", desc_en: "Responsive UI Grid", icon: "🅱️" },
@@ -376,7 +393,7 @@ function renderCertificates() {
                     ${currentLang === "id" ? cert.title_id : cert.title_en}
                 </h4>
                 <p class="text-xs text-emerald-400 font-medium mt-1">
-                    Universitas Gunadarma • ${currentLang === "id" ? cert.date_id : cert.date_en}
+                    ${cert.issuer || "Universitas Gunadarma"} • ${currentLang === "id" ? cert.date_id : cert.date_en}
                 </p>
                 <p class="text-xs text-slate-400 mt-3 leading-relaxed">
                     <strong class="text-slate-300">${currentLang === "id" ? "Materi:" : "Subjects:"}</strong>
@@ -386,7 +403,7 @@ function renderCertificates() {
             <div class="mt-4 pt-3 border-t border-slate-800/80 flex items-center justify-between">
                 <span class="text-[11px] text-slate-400 inline-flex items-center gap-1">
                     <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-400"></i>
-                    ${currentLang === "id" ? "Tersertifikasi Elektronik" : "Digitally Signed"}
+                    ${currentLang === "id" ? (cert.verified_id || "Tersertifikasi Elektronik") : (cert.verified_en || "Digitally Signed")}
                 </span>
                 <a href="${cert.file}" target="_blank" class="text-xs font-semibold text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1.5 transition-colors">
                     <span>${currentLang === "id" ? "Lihat PDF Asli" : "View Official PDF"}</span>
@@ -485,7 +502,7 @@ window.handleContactSubmit = function(e) {
     const bodyText = `Halo Rizky Maulana Saputra,
 
 Saya ${name}${company ? ' dari ' + company : ''}.
-ketertarikan posisi/keperluan: ${role}
+Ketertarikan posisi/keperluan: ${role}
 
 Pesan:
 ${message}

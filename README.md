@@ -8,7 +8,7 @@ Paket kode lengkap website portofolio profesional dengan konsep **Obsidian Slate
 Website portofolio ini **TIDAK memerlukan konfigurasi database (seperti MySQL/PostgreSQL)** karena menggunakan arsitektur **Static Frontend / Serverless** (sama seperti standar portofolio modern di Vercel dan GitHub Pages):
 1. **100% Gratis Selamanya di Vercel / GitHub Pages:** Anda tidak perlu menyewa VPS atau membayar hosting database bulanan.
 2. **Kecepatan Instan & Anti-Down:** Halaman dimuat sangat cepat tanpa jeda *query database* dan tidak akan pernah mengalami error *Database Connection Timed Out* saat dicek oleh HRD.
-3. **Aman dari Serangan SQL Injection:** Seluruh data proyek, 9 foto dokumentasi PKM PPPL, CV ATS (ID & EN), serta 10 file PDF sertifikat asli disimpan secara terstruktur di dalam kode dan folder aset statis.
+3. **Aman dari Serangan SQL Injection:** Seluruh data proyek, 9 foto dokumentasi PKM PPPL, CV ATS (ID & EN), serta 12 file PDF sertifikat resmi (BNSP, Universitas Gunadarma, & Yureka Education Center) disimpan secara terstruktur di dalam kode dan folder aset statis.
 4. **Fitur Kontak Tetap Berfungsi Penuh:** Formulir kontak sudah terintegrasi langsung dengan **WhatsApp Instan** dan **Email Client (`mailto:`)** tanpa memerlukan penyimpanan database.
 
 ---
@@ -29,11 +29,9 @@ portfolio_rizky_maulana_saputra/
     │   ├── lsp-sertifikasi.png # Bukti 8 Unit Kompetensi LSP Junior Web Programmer
     │   └── pkm/                # 9 Foto Dokumentasi PKM Mata Kuliah PPPL di Kelurahan Manggarai Selatan
     ├── cv/
-    │   ├── CV_ATS_Rizky_Maulana_Saputra_ID.pdf   # CV ATS Bahasa Indonesia (Siap Download)
-    │   ├── CV_ATS_Rizky_Maulana_Saputra_EN.pdf   # CV ATS Bahasa Inggris (Siap Download)
-    │   ├── CV_ATS_Rizky_Maulana_Saputra_ID.docx  # File Word Bahasa Indonesia
-    │   └── CV_ATS_Rizky_Maulana_Saputra_EN.docx  # File Word Bahasa Inggris
-    └── certificates/           # 10 File PDF Sertifikat Resmi Universitas Gunadarma
+    │   ├── CV_ATS_Rizky_Maulana_Saputra_ID.pdf   # CV ATS Bahasa Indonesia (1 Halaman, Clickable Links)
+    │   └── CV_ATS_Rizky_Maulana_Saputra_EN.pdf   # CV ATS English Version (1 Page, Clickable Links)
+    └── certificates/           # 12 File PDF Sertifikat Resmi (BNSP, Universitas Gunadarma & Yureka)
 ```
 
 ---
